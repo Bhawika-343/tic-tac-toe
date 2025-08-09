@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+      function getinfo(){
+        document.write("Desktop width: "+ screen.width+ "<br>");
+         document.write("Desktop height: "+ screen.height+ "<br>");
+          document.write("Colors: "+ screen.colorDepth+ "<br>");
+
+           document.write("Browser name: "+ navigator.appName+ "<br>");
+            document.write("Browser version: "+ navigator.appVersion+ "<br>");
+             document.write("Window location: "+ window.location+ "<br>");
+            }
+</script>
+</head>
+<body>
+    <input type="button" onclick="getinfo()" value="clickme">
+</body>
+</html>
